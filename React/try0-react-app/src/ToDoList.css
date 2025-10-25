@@ -1,0 +1,141 @@
+/* for ToDoList component  */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(0, 0%, 10%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  margin-top: 15vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container h2 {
+  font-size: 3rem;
+}
+
+.to-do-input {
+  margin-top: 10vh;
+  height: 1.7rem;
+  width: 20rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.to-do-input input {
+  height: 100%;
+  flex: 1;
+  padding: 0 0.5rem 0 0.5rem;
+  border: 1px solid hsl(0, 0%, 50%);
+  border-right: none; 
+  border-radius: 3px 0 0 3px;
+
+}
+
+.to-do-input button {
+  height: 100%;
+  width: 2rem;
+  border: 1px solid hsl(0, 0%, 50%);
+  border-left: none;
+  border-radius: 0 3px 3px 0;
+  color: white;
+  background-color: hsl(112, 70%, 50%);
+
+  transition: background-color 0.1s ease-out;
+}
+
+.to-do-input button:hover {
+  background-color: hsl(112, 50%, 50%);
+}
+
+.to-do-input button:active {
+  background-color: hsl(112, 70%, 50%);
+}
+
+.to-do-display {
+  margin-top: 10vh;
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.to-do-display ol {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.to-do-display li {
+  /* keep display: list-item to show numbers */
+  margin-bottom: 3vh;
+  list-style-position: inside; /* numbers now inside the li box */
+  background-color: hsl(0, 0%, 30%);
+  padding: 0.5rem; /* optional spacing */
+  border: 1px solid hsl(0, 0%, 80%);
+  border-radius: 5px;
+}
+
+.li-content {
+  display: flex;
+  justify-content: space-between; /* text left, buttons right */
+  align-items: center;
+  flex-wrap: wrap;  /* <-- allow items to wrap to next line */
+  gap: 5px;         /* optional spacing between wrapped items */
+}
+
+.buttons {
+  display: flex;
+  gap: 5px;  /* spacing between buttons */
+}
+
+.to-do-display-text {
+  flex: 1 1 150px; /* flex-grow, flex-shrink, flex-basis */
+  word-wrap: break-word; /* wrap long words */
+}
+
+.del-button {
+  width: 3rem;
+  border-radius: 3px;
+  color: white;
+  border: 1px solid hsl(0, 0%, 50%);
+  background-color: hsl(0, 70%, 50%);
+
+  transition: background-color 0.1s ease-out;
+}
+
+.del-button:hover {
+  background-color: hsl(0, 50%, 50%);
+}
+
+.del-button:active {
+  background-color: hsl(0, 70%, 50%);
+}
+
+.move-button {
+  border-radius: 3px;
+  border: 1px solid hsl(0, 0%, 50%);
+  background-color: hsl(225, 70%, 50%);
+
+  transition: background-color 0.1s ease-out;
+}
+
+.move-button:hover {
+  background-color: hsl(225, 50%, 50%);
+}
+
+.move-button:active {
+  background-color: hsl(225, 70%, 50%);
+}
